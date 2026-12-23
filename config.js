@@ -1,0 +1,1 @@
+window.CHRISTMAS_HQ_CONFIG={url:"https://jasfxdolrlvzrefltxlw.supabase.co",key:"sb_publishable_0R0Dfey_IPB7LXwbNuFR4Q_fxOdRrZD"};
